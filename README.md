@@ -1,4 +1,4 @@
-# h2337os
+# os
 
 A 64-bit monolithic hobby OS for x86_64, hand-rolled in C with Limine boot, FAT32 storage, multitasking, and a built-in shell.
 
